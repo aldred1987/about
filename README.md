@@ -14,4 +14,4 @@
 - готов выполнить тестовое задание и пройти собеседование  
 - на связи в телеграме [https://t.me/Arthur_ald](https://t.me/Arthur_ald)
   
-## [Моё портфолио](url)
+## [Моё портфолио](https://github.com/aldred1987/portfolio)
